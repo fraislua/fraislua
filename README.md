@@ -108,10 +108,10 @@ flowchart TB
 
 ### 最新
 
-- [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
+- [PCのClaude Codeから、スマホを操作する（Android-MCPとTailscale）](./docs/thinking/12_claude_code_android_phone_control.md)
 
 <details>
-<summary>すべての記事（11本）</summary>
+<summary>すべての記事（12本）</summary>
 
 #### ゲームデザイン・チーム開発
 
@@ -129,6 +129,7 @@ flowchart TB
 - [Google AI Proに付いてきたColabのクレジットで、大きめのオープンモデルを動かす](./docs/thinking/09_colab_credit_open_model_trial.md)
 - [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
 - [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
+- [PCのClaude Codeから、スマホを操作する（Android-MCPとTailscale）](./docs/thinking/12_claude_code_android_phone_control.md)
 
 </details>
 
