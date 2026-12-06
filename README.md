@@ -109,6 +109,8 @@ flowchart TB
 ### 最新
 
 - [PCのClaude Codeから、スマホを操作する（Android-MCPとTailscale）](./docs/thinking/12_claude_code_android_phone_control.md)
+- [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
+- [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
 
 <details>
 <summary>すべての記事（12本）</summary>
@@ -126,8 +128,11 @@ flowchart TB
 - [AIサブスクリプションの利用枠をAPI価格で並べる（まとめ）](./docs/thinking/06_ai_subscription_quota_summary.md)
 - [AIに調べさせた「他社の実測値」を一次情報で確かめる](./docs/thinking/07_ai_research_verification_and_harness.md)
 - [AIに任せた監査が5時間枠の140%を使った理由を、ログで確かめる](./docs/thinking/08_audit_token_overrun_log_analysis.md)
-- [Google AI Proに付いてきたColabのクレジットで、大きめのオープンモデルを動かす](./docs/thinking/09_colab_credit_open_model_trial.md)
 - [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
+
+#### AIツールの活用・環境づくり
+
+- [Google AI Proに付いてきたColabのクレジットで、大きめのオープンモデルを動かす](./docs/thinking/09_colab_credit_open_model_trial.md)
 - [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
 - [PCのClaude Codeから、スマホを操作する（Android-MCPとTailscale）](./docs/thinking/12_claude_code_android_phone_control.md)
 
