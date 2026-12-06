@@ -108,10 +108,10 @@ flowchart TB
 
 ### 最新
 
-- [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
+- [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
 
 <details>
-<summary>すべての記事（10本）</summary>
+<summary>すべての記事（11本）</summary>
 
 #### ゲームデザイン・チーム開発
 
@@ -128,6 +128,7 @@ flowchart TB
 - [AIに任せた監査が5時間枠の140%を使った理由を、ログで確かめる](./docs/thinking/08_audit_token_overrun_log_analysis.md)
 - [Google AI Proに付いてきたColabのクレジットで、大きめのオープンモデルを動かす](./docs/thinking/09_colab_credit_open_model_trial.md)
 - [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
+- [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
 
 </details>
 
@@ -139,4 +140,4 @@ flowchart TB
 
 ---
 
-最終更新日: 2026-11-10
+最終更新日: 2026-12-07
