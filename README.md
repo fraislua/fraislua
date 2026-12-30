@@ -108,12 +108,12 @@ flowchart TB
 
 ### 最新
 
+- [2026年12月のClaude Code利用記録](./docs/thinking/13_claude_code_usage_202612.md)
 - [PCのClaude Codeから、スマホを操作する（Android-MCPとTailscale）](./docs/thinking/12_claude_code_android_phone_control.md)
 - [自宅のGPU（12GB）で動かすQwen4を、Claudeと比べ、速くする](./docs/thinking/11_local_qwen4_vs_claude_and_speedup.md)
-- [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
 
 <details>
-<summary>すべての記事（12本）</summary>
+<summary>すべての記事（13本）</summary>
 
 #### ゲームデザイン・チーム開発
 
@@ -129,6 +129,7 @@ flowchart TB
 - [AIに調べさせた「他社の実測値」を一次情報で確かめる](./docs/thinking/07_ai_research_verification_and_harness.md)
 - [AIに任せた監査が5時間枠の140%を使った理由を、ログで確かめる](./docs/thinking/08_audit_token_overrun_log_analysis.md)
 - [Claude ProからMaxに変えた1ヶ月で、使い方はどう変わったか](./docs/thinking/10_claude_pro_to_max_one_month.md)
+- [2026年12月のClaude Code利用記録](./docs/thinking/13_claude_code_usage_202612.md)
 
 #### AIツールの活用・環境づくり
 
@@ -146,4 +147,4 @@ flowchart TB
 
 ---
 
-最終更新日: 2026-12-07
+最終更新日: 2026-12-30
